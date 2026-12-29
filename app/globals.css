@@ -1,0 +1,13 @@
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;700&family=Dancing+Script:wght@700&display=swap");
+@import "tailwindcss";
+@theme {
+  --color-cocoa: #3b1f14;
+  --color-cream: #fbf3e9;
+  --color-caramel: #f0d9bd;
+  --color-berry: #8a4b24;
+  --color-pink-400: #3b1f14;
+  --font-script: "Fredoka", sans-serif;
+  --font-serif: "Nunito", sans-serif;
+  --font-tag: "Dancing Script", cursive;
+}
+body { background: var(--color-cream); color: var(--color-cocoa); }
